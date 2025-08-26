@@ -1,0 +1,5 @@
+Flask
+pandas
+sdv
+Flask-Cors
+openpyxl
